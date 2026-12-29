@@ -1,0 +1,42 @@
+# Python / Backend
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Databases & Backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backups/
+
+# Secrets & Environment Variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Real shop spreadsheets containing customer PII (kept local only)
+backend/data/*.xlsx
+backend/data/*.xls
+backend/data/*.csv
+
+# Node / Next.js Frontend
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.turbo/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
